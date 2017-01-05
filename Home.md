@@ -1,19 +1,11 @@
 # A Skip-List-Based NOR-Flash File System: Exploiting the Use of Physical Pointers
 
-## Outline
-
-### Introduction – preface
-* Motivation
-* Skiplistdatastructure
-
-### Background and Related Work
-
-### A Skip-List-Based File System over Nor flash
-* FundamentalIssue
-* ASkipListImplementation
-* MetadataobjectsandDataobjects – Key-codingscheme
-* FileandDirectoryoperations
-
-### Evaluation
-### Conclusion
-### Future work
+## Introduction
+### preface
+* Shock-resistance, high density and power efficiency of Flash abstract embedded systems
+* Flash substitute the traditional storage and be used widely on mobile/portable device
+* Mobile/portable device is more powerful and Flash is too big that need to be managed efficiently
+* Physical property of Flash <br>
+    1. Write-once, bulk-erasing, livespan <br>
+    2. Performance, wear leveling and out-place update
+* Out-place update
