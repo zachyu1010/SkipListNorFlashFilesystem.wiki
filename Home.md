@@ -9,3 +9,4 @@
     1. Write-once, bulk-erasing, livespan <br>
     2. Performance, wear leveling and out-place update
 * Out-place update
+<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_outplace_update.png" alt="alt text" height=50 hspace=100>
