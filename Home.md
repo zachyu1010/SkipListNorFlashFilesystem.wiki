@@ -16,3 +16,6 @@
 
 <img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_logic_pointer_physical_pointer.png" alt="alt text" height=300 hspace=50>
 
+Drawbacks of Logic pointer
+* Scanning on boot to build translation layer and taking long initialization time
+* Memory space required to store the translation layer
