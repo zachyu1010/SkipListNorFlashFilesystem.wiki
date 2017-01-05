@@ -10,4 +10,4 @@
     2. Performance, wear leveling and out-place update
 * Out-place update
 
-<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_outplace_update.png" alt="alt text" height=300 hspace=50>
+<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_outplace_update.png" alt="alt text" height=250 hspace=50>
