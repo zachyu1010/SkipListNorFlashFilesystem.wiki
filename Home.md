@@ -11,3 +11,8 @@
 * Out-place update
 
 <img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_outplace_update.png" alt="alt text" height=250 hspace=50>
+
+* Out-place update with Logic pointer vs In-place update with physical pointer
+
+<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_logic_pointer_physical_pointer.png" alt="alt text" height=300 hspace=50>
+
