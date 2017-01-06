@@ -27,9 +27,9 @@
 * Physical Pointers and Block Layout
     * Style of pointer update with new layout
 
-<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/2_physical_pointer_and_block_layout_2.png" alt="alt text" height=300 hspace=50>
+<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/2_physical_pointer_and_block_layout_2.png" alt="alt text" height=450 hspace=50>
 
 * Why partition?
     * Reduce mass in-pointers to number of max level of skip list
 
-<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/2_garbage_collection_and_partition.png" alt="alt text" height=300 hspace=50>
+<img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/2_garbage_collection_and_partition.png" alt="alt text" height=450 hspace=50>
