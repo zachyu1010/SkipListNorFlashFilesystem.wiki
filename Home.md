@@ -1,1 +1,1 @@
-Welcome to the SkipListNorFlashFilesystem wiki!
+This Article briefly discusses how to use skip list to implement a file system on NOR-Flash and suggests some methods dealing with issues when taking the properties of flash into consideration.
