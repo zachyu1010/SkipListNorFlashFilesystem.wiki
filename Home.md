@@ -25,7 +25,9 @@
     * To eliminate RAM-resident translation table
     * To eliminate the initial scan procedure
     * To serve as an efficient data repository for applications and file systems
-* Skip list data structure
+
+### Skip list data structure
+* Why skip list?
     * Keep technical problem of using pointer
     * Trade reads for writes by adjusting number of pointers
 * Skip list
@@ -35,3 +37,21 @@
 
 <img src="https://github.com/zachyu1010/SkipListNorFlashFilesystem/blob/master/images/1_skip_list.png" alt="alt text" height=150 hspace=50>
 
+### Background and Related Work
+* Block device emulation
+    * FTL, NFTL
+    * Translation table in ram for block mapping
+* Native Filesystem
+    * JFFS1/2/3, YAFFS1/2 [4][5]
+        - Take into consideration physical property of flash
+        - Translation table in ram for data object
+        - Control metadata in ram for system control
+* Index structure
+    * B-tree and R-tree over FTL
+    * Pack operations into reservation buffer to reduce influence of small writing
+    * Node translation table for disorder info of operations on some node
+* MicroHash
+    * Physical pointer, good wear-leveling, good searching time
+    * Specific application to sensor devices with temporal data
+
+## A Skip-List-Based File System over Nor flash
